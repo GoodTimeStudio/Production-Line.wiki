@@ -12,11 +12,11 @@
  - [ ] hu container
  - [ ] hu trader
  - [ ] hu centrifuge？
-- [*] world gen
- - [*] iridium
- - [*] basalt
+- [x] world gen
+ - [x] iridium
+ - [x] basalt
 - [ ] others
  - [ ] tossable uranium
- - [*] add water hyacinth
- - [*] add more tree taps
+ - [x] add water hyacinth
+ - [x] add more tree taps
  - [ ] special containers for special fluid
