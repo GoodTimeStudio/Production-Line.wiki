@@ -1,4 +1,4 @@
 English Pages | Mandarin Pages
 --------------| --------------
-<Home> | <主页>
-<Future Plans> | <未来展望>
+[Home] (Home) | [主页] (主页)
+[Future Plans] (Future Plans) | [未来展望] (未来展望)
